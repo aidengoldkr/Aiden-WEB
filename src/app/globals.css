@@ -11,12 +11,19 @@
   --layout-max-width: calc(1500px * var(--desktop-scale));
   --layout-edge: clamp(24px, 6vw, calc(90px * var(--desktop-scale)));
   --layout-mobile-edge: 20px;
+  --topbar-height: 64px;
   --layout-gap: clamp(24px, 5vw, calc(75px * var(--desktop-scale)));
 }
 
 @media (min-width: 1600px) {
   :root {
     --desktop-scale: 1.08;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --topbar-height: 56px;
   }
 }
 

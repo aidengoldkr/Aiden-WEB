@@ -1,9 +1,9 @@
 {
-  "career": [
+  "education": [
     {
-      "period": "2026 ~ Present",
+      "period": "Mar 2026 ~ Dec 2026",
       "title": "AI·SW Maestro 17th Cohort",
-      "description": "Youngest trainee"
+      "description": "Youngest trainee · Completed"
     },
     {
       "period": "2025 ~ Present",
@@ -11,12 +11,22 @@
       "description": "Currently enrolled (6th Cohort)"
     },
     {
-      "period": "2023-2024",
-      "title": "KAIST IP Entrepreneur Program 14th Cohort",
-      "description": "Completed Basic & Advanced Courses"
+      "period": "2025",
+      "title": "Asan YouthPreneur Entrepreneur Atelier",
+      "description": "Completed"
     },
     {
-      "period": "2020-2022",
+      "period": "2023 ~ 2024",
+      "title": "KAIST IP Entrepreneur Program 14th Cohort",
+      "description": "Completed Basic & Advanced Courses · 2023 Global Entrepreneurship Training"
+    },
+    {
+      "period": "2022",
+      "title": "YIP Youth Inventor Program",
+      "description": "Completed"
+    },
+    {
+      "period": "2020 ~ 2022",
       "title": "Guri·Namyangju Dorong Invention Education Center",
       "description": "Completed 3-Year Program"
     }
@@ -56,18 +66,10 @@
       ]
     }
   ],
-  "experience": [
-    "2022 YIP Youth Inventor Program - Completed",
-    "KIPO Youth Inventor Reporters - 16th~18th",
-    "KAIST IP-CEO 2023 Global Entrepreneurship Training",
-    "2025 Asan YouthPreneur Entrepreneur Atelier - Completed",
-    "DKSH VERTEX Digital Convergence Product Development Department - 1st President & Co-founder",
-    "Deokso Middle School Makers Lab - Co-founder",
-    "ESSENTIA Science - Founding Head of IT Department"
-  ],
   "certificates": [
     "COS Pro Python Level 1",
     "COS Pro C++ Level 1",
+    "TOPCIT Level 3",
     "TRIZ Specialist Level 1",
     "1 Registered Patent / 11 Patent Applications"
   ]

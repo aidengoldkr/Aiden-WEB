@@ -18,7 +18,6 @@
   align-items: center;
   background-color: #23232354;
   backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
   padding: 10px;
   border-radius: 10px;
   gap: 24px;

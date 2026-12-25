@@ -1,9 +1,9 @@
 {
-  "career": [
+  "education": [
     {
-      "period": "2026 ~ 현재",
+      "period": "2026.03 ~ 2026.12",
       "title": "AI·SW Maestro 17기",
-      "description": "최연소 연수생"
+      "description": "최연소 연수생 · 수료"
     },
     {
       "period": "2025 ~ 현재",
@@ -11,12 +11,22 @@
       "description": "재학 중 (6기)"
     },
     {
-      "period": "2023-2024",
-      "title": "KAIST IP 영재기업인교육원 14기",
-      "description": "기본 & 심화과정 수료"
+      "period": "2025",
+      "title": "아산유스프러너 창업가의 아뜰리에",
+      "description": "수료"
     },
     {
-      "period": "2020-2022",
+      "period": "2023 ~ 2024",
+      "title": "KAIST IP 영재기업인교육원 14기",
+      "description": "기본 & 심화과정 수료 · 2023 글로벌 기업가정신 연수"
+    },
+    {
+      "period": "2022",
+      "title": "YIP 청소년 발명가 프로그램",
+      "description": "수료"
+    },
+    {
+      "period": "2020 ~ 2022",
       "title": "구리·남양주교육지원청 도농발명교육센터",
       "description": "3년 과정 수료"
     }
@@ -56,18 +66,10 @@
       ]
     }
   ],
-  "experience": [
-    "2022 YIP 청소년발명가 프로그램 - 수료",
-    "특허청 청소년 발명기자단 - 16~18기",
-    "KAIST IP-CEO 2023 글로벌 기업가정신 연수",
-    "2025 아산유스프러너 창업가의 아뜰리에 - 수료",
-    "DKSH VERTEX 디지털융합제품개발부 - 1기 회장 & 공동설립자",
-    "덕소중학교 창의메이킹 동아리 Makers Lab - 공동설립자",
-    "ESSENTIA Science 정보통신부 창설 & 초대 부장"
-  ],
   "certificates": [
     "COS Pro Python 1급",
     "COS Pro C++ 1급",
+    "TOPCIT 수준 3",
     "트리즈 전문가 1수준",
     "특허등록 1건 / 특허출원 11건"
   ]

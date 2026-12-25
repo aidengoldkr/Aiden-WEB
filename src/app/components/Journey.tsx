@@ -17,8 +17,8 @@ export default function Journey() {
   );
   const achievementLabels =
     language === "ko"
-      ? { title: "MORE RECORDS", awards: "수상", experience: "경험", certificates: "자격/특허" }
-      : { title: "MORE RECORDS", awards: "Awards", experience: "Experience", certificates: "Certificates" };
+      ? { title: "MORE RECORDS", awards: "수상", certificates: "자격/특허" }
+      : { title: "MORE RECORDS", awards: "Awards", certificates: "Certificates" };
 
   return (
     <section className={styles.journey} id="journey">
@@ -77,14 +77,6 @@ export default function Journey() {
                   </div>
                 ))}
               </div>
-            </div>
-            <div className={styles.achievementColumn}>
-              <span className={styles.achievementLabel}>{achievementLabels.experience}</span>
-              <ul className={styles.achievementList}>
-                {profileData.experience.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
             </div>
             <div className={styles.achievementColumn}>
               <span className={styles.achievementLabel}>{achievementLabels.certificates}</span>

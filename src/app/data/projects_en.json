@@ -1,1016 +1,112 @@
 [
   {
-    "id": "todit",
-    "name": "ToDit",
-    "slug": "todit",
-    "tagline": "AI productivity system for turning messy thoughts into executable workflows",
-    "summary": "A productivity platform that converts unstructured inputs into actionable task trees",
-    "description": "ToDit is an AI-powered productivity platform designed to transform scattered thoughts, images, notes, and documents into structured execution flows. Instead of focusing only on task completion like traditional TODO apps, ToDit externalizes the reasoning process itself. Users can input vague goals or raw ideas, and the inPaser engine recursively breaks them down into actionable subtasks, schedules, and execution paths. Inspired by tools like Workflowy and Obsidian, the project focuses on building executable structures rather than static notes. The product is currently in Lite beta with ongoing experimentation around feedback loops, onboarding, and free/Pro monetization.",
-    "homeDescription": "A productivity platform that turns scattered thoughts and inputs into executable task trees. Rather than a simple TODO, it focuses on structuring goals into subtasks and schedule flows.",
-    "category": "saas",
-    "status": "mvp",
-    "isMain": true,
-    "featuredOrder": 1,
-    "period": {
-      "start": "2026-04",
-      "end": null
-    },
-    "links": {
-      "live": null,
-      "github": null,
-      "demo": null,
-      "article": null
-    },
-    "media": {
-      "thumbnail": null,
-      "images": [],
-      "videos": []
-    },
-    "techStack": {
-      "frontend": [
-        "Next.js",
-        "React",
-        "TypeScript"
-      ],
-      "backend": [],
-      "database": [
-        "Supabase"
-      ],
-      "infra": [
-        "AWS Lambda",
-        "API Gateway"
-      ],
-      "ai": [
-        "OCR",
-        "LLM",
-        "Insight Parser"
-      ],
-      "tools": []
-    },
-    "team": {
-      "type": "solo",
-      "size": 1,
-      "myRoles": [
-        "PM",
-        "Frontend",
-        "Product Design"
-      ],
-      "contribution": "Led planning, product structure design, and frontend implementation"
-    },
-    "details": {
-      "problem": "Most task managers stop at writing down tasks and checking them off. The hard part is figuring out where and how to break a vague goal into executable steps, and existing tools don't structure that thinking-to-execution process. As a result, users think outside the tool and only copy results back in, repeating an inefficient loop.",
-      "solution": "ToDit interprets unstructured input with the Insight Parser, automatically converting goals into executable task trees and externalizing the goal → subtask → schedule breakdown on a single screen. Instead of recording only results, users can visually handle the flow from thought to execution and clarify their next action.",
-      "keyFeatures": [
-        {
-          "title": "Unstructured input structuring",
-          "description": "Interprets free-form input such as text and images and converts it into executable task units along with context like dates and priorities. Even when users throw in unorganized thoughts, they get a structured starting point."
-        },
-        {
-          "title": "Task tree",
-          "description": "Recursively decomposes a goal into parent and child nodes and visualizes it as a tree, making the hierarchy of thought and execution clear at a glance. Schedule back-calculation connects each node to when it should be executed."
-        },
-        {
-          "title": "AI-based task suggestions",
-          "description": "Based on the input context and tree structure, it structurally suggests the next task or missing steps, reducing where users get stuck and keeping execution continuous."
-        }
-      ],
-      "architecture": "A Next.js (App Router) and React·TypeScript frontend handles tree interactions and the input UI, while Supabase manages the data, authentication, and real-time sync layers. Unstructured input is processed by the in-house Insight Parser engine, designed as a pipeline of input → interpretation → task tree generation → schedule back-calculation.",
-      "learnings": "We confirmed that a productivity tool's competitiveness depends not on the number of features but on how naturally it captures the user's thinking structure. We also verified firsthand, through the Lite beta feedback loop, that conveying value within three seconds on the first screen determines beta retention."
-    },
-    "achievements": {
-      "awards": [],
-      "metrics": [],
-      "press": []
-    },
-    "visibility": {
-      "showOnHome": true,
-      "showInProjects": true,
-      "allowDetailPage": true
-    }
+    "name": "DevFit",
+    "description": "An AI technical interview prep service that analyzed job postings and candidates' GitHub code to generate likely questions and mock interviews. I was PM and led frontend development on a three-person SW Maestro team; the service linked 1,880 past questions from 106 companies and ran until November 2026.",
+    "tags": [
+      "Next.js",
+      "TypeScript",
+      "Amazon Bedrock",
+      "AWS"
+    ],
+    "url": "https://devfit.app",
+    "images": [
+      {
+        "src": "/asset/projects/devfit.webp",
+        "alt": "DevFit landing page with a Korean headline about preparing for technical interviews using your own code, start buttons, and the job posting screen.",
+        "width": 1600,
+        "height": 1000
+      }
+    ]
   },
   {
-    "id": "baekjoon-memorial",
-    "name": "BaekJoon Memorial",
-    "slug": "baekjoon-memorial",
-    "tagline": "Community memorial platform preserving the final moments of an online coding era",
-    "summary": "A participatory memorial website built around the shutdown of a major algorithm community",
-    "description": "Built and deployed within roughly 10 hours after news surrounding the possible shutdown of Baekjoon Online Judge spread through the Korean algorithm community, this memorial website allowed users to leave messages and preserve memories tied to an entire era of competitive programming culture. Because the emotional momentum of the event was highly time-sensitive, speed mattered more than perfection. The platform rapidly spread across PS communities and reached over 200 participants, eventually receiving media coverage as well. The project became a strong demonstration of fast execution, community timing, and lightweight product delivery.",
-    "homeDescription": "A participatory memorial website built in about 10 hours so as not to miss the community's brief moment. Through fast deployment and spread, over 200 users left their records.",
-    "category": "web",
-    "status": "launched",
-    "isMain": true,
-    "featuredOrder": 2,
-    "period": {
-      "start": null,
-      "end": null
-    },
-    "links": {
-      "live": null,
-      "github": null,
-      "demo": null,
-      "article": null
-    },
-    "media": {
-      "thumbnail": null,
-      "images": [],
-      "videos": []
-    },
-    "techStack": {
-      "frontend": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "TanStack Query"
-      ],
-      "backend": [],
-      "database": [
-        "Supabase"
-      ],
-      "infra": [],
-      "ai": [],
-      "tools": [
-        "NextAuth"
-      ]
-    },
-    "team": {
-      "type": "team",
-      "size": 2,
-      "myRoles": [
-        "PM",
-        "Web Development",
-        "OAuth",
-        "DB"
-      ],
-      "contribution": "Project planning, backend infrastructure setup, frontend development, and overall web development",
-      "otherMembers": [
-        {
-          "label": "rupital - Yoo Chang-yong",
-          "roles": [
-            "Designer"
-          ],
-          "contribution": "Built the floating comment component and led the overall design"
-        }
-      ]
-    },
-    "details": {
-      "problem": "News spread that Baekjoon, a space long shared by algorithm learners, might disappear, but there was nowhere to leave behind the memories and emotions of that era. Because mourning sentiment concentrates in the short window while an issue is hot, there was a strong timing constraint—build it too late and the meaning is gone.",
-      "solution": "Aiming to go from planning to deployment in about 10 hours, we built a memorial website focused on a single core feature: letting users log in and leave a final message and record. We stripped away unnecessary features and completed only the participation experience quickly, so it could spread immediately while the issue was alive.",
-      "keyFeatures": [
-        {
-          "title": "Participatory records",
-          "description": "Provides a memorial space where users can leave memories and final messages tied to Baekjoon. The writing flow was simplified so anyone could participate in a short time."
-        },
-        {
-          "title": "Authenticated writing",
-          "description": "NextAuth-based login blocks indiscriminate posting and spam, building a trustworthy participation environment."
-        },
-        {
-          "title": "Efficient data handling",
-          "description": "TanStack Query efficiently fetches and caches surging participation data, maintaining a stable read experience even during traffic spikes."
-        }
-      ],
-      "architecture": "A structure that combines a Next.js·React·TypeScript frontend with Supabase as the data store and NextAuth as the authentication layer, managing server state and caching with TanStack Query. To deploy quickly, the components were minimized using a familiar stack.",
-      "learnings": "Through rapid development, deployment, and community spread, I experienced firsthand that in timing-critical projects, shipping now creates more value than polish. At the same time, I confirmed that data handling and authentication design under traffic spikes determine real service reliability."
-    },
-    "achievements": {
-      "awards": [],
-      "metrics": [
-        {
-          "label": "Development",
-          "value": "Built and deployed in roughly 10 hours"
-        },
-        {
-          "label": "Participants",
-          "value": "200+ users participated"
-        }
-      ],
-      "press": []
-    },
-    "visibility": {
-      "showOnHome": true,
-      "showInProjects": true,
-      "allowDetailPage": true
-    }
+    "name": "Insight Parser",
+    "description": "A document-parsing engine that turns photos, PDFs, and text into structured data other services can use directly.",
+    "points": [
+      {
+        "label": "Why it matters",
+        "text": "Keeps document-reading rules in one engine instead of in every app, so multiple services can share them."
+      },
+      {
+        "label": "What's different",
+        "text": "It doesn't leave everything to an LLM. Only one of 14 steps calls the LLM; code verifies dates and rebuilds tables."
+      },
+      {
+        "label": "Results",
+        "text": "Table reconstruction raised due-date accuracy on table documents from 19% to 61% (in-house evaluation). Patent filed; Grand Prize at the Chung-Ang University high school AI competition."
+      },
+      {
+        "label": "Used in",
+        "text": "Released through the to-do app ToDit; integrated with the senior-care app ON-Alim at demo stage."
+      }
+    ],
+    "tags": [
+      "OCR",
+      "LLM",
+      "TypeScript",
+      "Next.js",
+      "Spring Boot"
+    ],
+    "url": null,
+    "images": [
+      {
+        "src": "/asset/projects/insight-parser-pipeline.webp",
+        "alt": "Insight Parser pipeline in Korean: 4 input and validation steps, 6 rebuild and assembly steps, 1 AI decision step, and 3 date-check and cleanup steps. Of the 14 steps, only one is left to AI.",
+        "width": 2660,
+        "height": 1391,
+        "diagram": true
+      }
+    ]
   },
   {
-    "id": "essentia-science",
-    "name": "ESSENTIA Platform",
-    "slug": "essentia-science",
-    "tagline": "The operating system for a student science society",
-    "summary": "Web platform running a society's members, approvals, projects, and finances",
-    "description": "ESSENTIA Platform is a single web system that runs everything for ESSENTIA Science, a student science & math society founded in July 2025 and registered as a non-profit in 2026. It spans membership, org chart, research projects, forum, voting, document archive, finance, sponsorships, and an admin console across 203 REST endpoints, 70 screens, and 38 database tables. The core of the work was moving paper project proposals and budget requests into electronic forms and encoding a three-step sequential approval flow — department head, operations head, then society president — so the system enforces it. Admissions were unified into one pipeline from application through screening, interview, acceptance, and account provisioning, with every state change written to an audit log so records survive leadership turnover. It began as a Next.js full-stack app, then all 85 server actions were migrated to REST and the product was split into a static frontend and a Spring Boot API for permission safety and maintainability. It runs the society's real operations today at www.essentia-sci.org.",
-    "homeDescription": "An operating platform tying together ESSENTIA's members, electronic approvals, projects, finances, and archive. Paper proposals and budget requests became a three-step approval flow, and the system runs the society's real operations.",
-    "category": "web",
-    "status": "launched",
-    "isMain": true,
-    "featuredOrder": 3,
-    "period": {
-      "start": "2026-02",
-      "end": null
-    },
-    "links": {
-      "live": "https://www.essentia-sci.org",
-      "github": "https://github.com/ESSENTIA-Science",
-      "demo": null,
-      "article": null
-    },
-    "media": {
-      "thumbnail": null,
-      "images": [],
-      "videos": []
-    },
-    "techStack": {
-      "frontend": [
-        "Next.js 16",
-        "React 19",
-        "TypeScript",
-        "CSS Modules",
-        "TanStack Query"
-      ],
-      "backend": [
-        "Spring Boot 4",
-        "Java 21",
-        "Spring Security",
-        "JPA / Hibernate",
-        "Flyway"
-      ],
-      "database": [
-        "PostgreSQL 17",
-        "Neon"
-      ],
-      "infra": [
-        "AWS EC2",
-        "S3",
-        "CloudFront",
-        "Docker",
-        "Caddy",
-        "GitHub Actions"
-      ],
-      "ai": [],
-      "tools": [
-        "Gradle",
-        "Testcontainers",
-        "PDFBox"
-      ]
-    },
-    "team": {
-      "type": "solo",
-      "size": 1,
-      "myRoles": [
-        "Tech Lead",
-        "Backend",
-        "Frontend",
-        "Infra"
-      ],
-      "contribution": "As head of the IT department, owned the whole stack solo — architecture, backend and frontend implementation, AWS infrastructure, deployment, and operations"
-    },
-    "details": {
-      "problem": "The society ran on paper forms and individual messages. Project proposals and budget requests had to be printed and signed by hand, while admissions — application, screening, interview, acceptance, account provisioning — lived in one officer's memory and chat history. As membership grew it became impossible to trace who approved what and when, and every leadership handover erased the record.",
-      "solution": "An integrated operating platform that maps the society's real units of work directly onto domain models. Proposals and budget requests became electronic forms with a system-enforced three-step sequential approval, and admissions were connected into a single pipeline from application to account provisioning. Every state change is written to an audit log so handovers and traceability hold up over time.",
-      "keyFeatures": [
-        {
-          "title": "Electronic approval for proposals and budgets",
-          "description": "Project proposals and budget requests are filed as electronic forms and routed through a three-step sequential approval — department head, operations head, society president. Approved documents are rendered to PDF server-side for archiving and printing."
-        },
-        {
-          "title": "Membership and permission pipeline",
-          "description": "Admissions run as one flow from application through screening, interview, acceptance, and account provisioning, layered on a four-tier permission model (officer, member, non-member, anonymous) that also drives the org chart and department structure."
-        },
-        {
-          "title": "Static frontend, API-owned logic",
-          "description": "The frontend ships zero server code — authentication, permissions, and business logic all live in the backend. Dynamic routes lost to static export were restored with a CloudFront Function viewer-request rewrite, and link previews with OG cards the backend renders on the fly using Java2D."
-        },
-        {
-          "title": "Identity-repeated verification",
-          "description": "175 Testcontainers-based integration tests cover policy and rules; 103 HTTP E2E tests against the live server cover wiring, serialization, and authorization. The E2E suite replays the same requests across officer, member, non-member, and anonymous sessions so authorization can't appear to pass by testing only the privileged path."
-        }
-      ],
-      "architecture": "Requests pass through Cloudflare DNS: the web side hits CloudFront (with WAF and OAC) in front of an S3 bucket holding the Next.js static export, while the API resolves to an Elastic IP on an EC2 t4g.small (ARM) where Caddy auto-renews TLS and reverse-proxies a Dockerized Spring Boot 4 service. Data lives in Neon PostgreSQL 17, with Flyway as the sole owner of the schema (ddl-auto set to validate). File uploads use presigned URLs — the browser PUTs straight to S3 and the server re-verifies with headObject. Deployment runs on GitHub Actions assuming a role via OIDC with no long-lived keys: build and test, push to ECR, swap the container through SSM RunCommand; the web pipeline syncs S3 and invalidates CloudFront. Running Caddy instead of a load balancer keeps the whole system at roughly $18 a month.",
-      "learnings": "Static export buys cost and stability at the price of SEO and dynamic routing — rather than hide that, I documented the trade-off and bought back what mattered with a CloudFront rewrite and server-rendered OG cards. Neon has no Seoul region, so I accepted a 77–106ms round trip; at 33 members, explicitly choosing an affordable cost beats chasing the optimum. And catching a misplaced X-Forwarded-For trust boundary — which would have allowed rate-limit bypass and audit-log poisoning at once — taught me that permissions are held not by the code that checks them but by the way you design their verification."
-    },
-    "achievements": {
-      "awards": [],
-      "metrics": [
-        {
-          "label": "REST endpoints",
-          "value": "203"
-        },
-        {
-          "label": "Screens / DB tables",
-          "value": "70 / 38"
-        },
-        {
-          "label": "Automated checks",
-          "value": "175 integration + 103 E2E"
-        },
-        {
-          "label": "Running cost",
-          "value": "~$18 / month"
-        }
-      ],
-      "press": []
-    },
-    "visibility": {
-      "showOnHome": true,
-      "showInProjects": true,
-      "allowDetailPage": true
-    }
+    "name": "ESSENTIA",
+    "description": "An operations platform for ESSENTIA Science, a student science society of about 50 members from 18 schools, unifying members, approvals, projects, and finance. Also built the website and CMS for its rocket project ICAROS, cutting publishing time from 5–7 minutes to about 23 seconds. Built and now runs the website and research archive admin for MSC, its medicinal and synthetic chemistry group.",
+    "tags": [
+      "Next.js",
+      "Spring Boot",
+      "TypeScript",
+      "PostgreSQL",
+      "AWS"
+    ],
+    "url": "https://www.essentia-sci.org",
+    "images": [
+      {
+        "src": "/asset/projects/essentia-home.webp",
+        "alt": "ESSENTIA Science home page with a Korean headline meaning 'Every discovery begins with a single question' and a membership application button.",
+        "width": 900,
+        "height": 562
+      },
+      {
+        "src": "/asset/projects/essentia-icaros.webp",
+        "alt": "ICAROS website home with the line 'We learn from cosmos not only textbook' over a photo of a rocket in flight.",
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "src": "/asset/projects/essentia-msc.webp",
+        "alt": "MSC website home with the title 'Medicinal & Synthetic Chemistry' and a flask and DNA illustration.",
+        "width": 1440,
+        "height": 900
+      }
+    ]
   },
   {
-    "id": "icaros",
-    "name": "ICAROS",
-    "slug": "icaros",
-    "tagline": "Aerospace research project focused on UAV systems and simulation",
-    "summary": "Exploratory aerospace project centered on UAV design, flight control, and simulation",
-    "description": "ICAROS is an aerospace exploration project focused on UAV design and flight control systems. The project separates its public-facing research channel from its simulation environment, using icaros.kr as a documentation and branding platform while operating sim.icaros.kr as an isolated experimental space for simulation and control validation. The long-term vision is to build foundations related to autonomous mobility and intelligent control systems through aerospace-oriented experimentation.",
-    "category": "research",
-    "status": "prototype",
-    "isMain": false,
-    "featuredOrder": null,
-    "period": {
-      "start": null,
-      "end": null
-    },
-    "links": {
-      "live": "https://icaros.kr",
-      "github": null,
-      "demo": "https://sim.icaros.kr",
-      "article": null
-    },
-    "media": {
-      "thumbnail": null,
-      "images": [],
-      "videos": []
-    },
-    "techStack": {
-      "frontend": [],
-      "backend": [],
-      "database": [],
-      "infra": [],
-      "ai": [],
-      "tools": [
-        "Simulation",
-        "Flight Control",
-        "UAV"
-      ]
-    },
-    "team": {
-      "type": "solo",
-      "size": 1,
-      "myRoles": [
-        "Research",
-        "Simulation Design",
-        "System Planning"
-      ],
-      "contribution": "Set the direction for UAV design and control research and built the simulation platform"
-    },
-    "details": {
-      "problem": "UAV design and flight control carry high cost and risk when accessing real systems, so an environment to safely validate hypotheses before physical testing is needed. In addition, when the research process and outputs are scattered, the context of exploration doesn't accumulate.",
-      "solution": "By separating the main site for UAV technology exploration from the simulation subdomain, the research narrative and the experimental environment were structurally divided. Flight and control scenarios are repeatedly validated in the simulation space, while the process and results accumulate on the main channel.",
-      "keyFeatures": [
-        {
-          "title": "UAV technology exploration",
-          "description": "Researches core elements of aerospace technology centered on UAV design and flight control, laying a foundation to expand into mobility and control systems."
-        },
-        {
-          "title": "Simulation space",
-          "description": "Through sim.icaros.kr, operates an independent experimental space for validating flight and control scenarios before physical testing."
-        },
-        {
-          "title": "Project branding",
-          "description": "Centered on icaros.kr, organizes the research direction, progress, and outputs into a single brand narrative to accumulate the context of exploration."
-        }
-      ],
-      "architecture": "A web-based structure that separates the main domain (icaros.kr) from the simulation subdomain (sim.icaros.kr), designed so the research-content area and the experimental area can be operated and expanded independently.",
-      "learnings": "I organized the insight that a structure accumulating research context, rather than one-off experiments, holds greater value in long-term exploration, and I laid a foundation to broaden the project's spectrum into mobility and control systems through the aerospace domain."
-    },
-    "achievements": {
-      "awards": [],
-      "metrics": [],
-      "press": []
-    },
-    "visibility": {
-      "showOnHome": false,
-      "showInProjects": true,
-      "allowDetailPage": true
-    }
-  },
-  {
-    "id": "on-alim",
-    "name": "ON-Alim",
-    "slug": "on-alim",
-    "tagline": "AI-powered assistant helping seniors convert daily information into action",
-    "summary": "Senior-focused AI assistant that turns fragmented life information into actionable reminders",
-    "description": "ON-Alim is an AI reminder assistant designed to reduce the cognitive burden seniors face when processing medicine labels, bills, schedules, and smartphone notifications. Using OCR, voice input, and notification parsing, the app extracts structured information such as time, location, medication schedules, and priorities through the Insight Parser engine. Instead of merely displaying information, the system focuses on transforming information into concrete daily actions through strong reminders and simplified execution flows.",
-    "category": "app",
-    "status": "mvp",
-    "isMain": false,
-    "featuredOrder": null,
-    "period": {
-      "start": "2026-05",
-      "end": null
-    },
-    "links": {
-      "live": null,
-      "github": null,
-      "demo": null,
-      "article": null
-    },
-    "media": {
-      "thumbnail": null,
-      "images": [],
-      "videos": []
-    },
-    "techStack": {
-      "frontend": [
-        "Flutter",
-        "Dart"
-      ],
-      "backend": [],
-      "database": [],
-      "infra": [],
-      "ai": [
-        "OCR",
-        "LLM",
-        "Insight Parser"
-      ],
-      "tools": [
-        "Android Emulator"
-      ]
-    },
-    "team": {
-      "type": "team",
-      "size": 2,
-      "myRoles": [
-        "PM",
-        "App Development",
-        "AI Flow Design"
-      ],
-      "contribution": "Defined the problem, designed the app structure, implemented it in Flutter, and designed the unstructured-information parsing flow",
-      "otherMembers": [
-        {
-          "label": "Kim Chan-woo",
-          "roles": [
-            "Service Research",
-            "Presentation"
-          ],
-          "contribution": "Researched senior usage scenarios and prepared the competition presentation"
-        }
-      ]
-    },
-    "details": {
-      "problem": "Amid small text, complex bills, medication schedules, and a flood of smartphone notifications, seniors struggle to read, remember, and act on what to do and when. The information is already in hand, but they most often miss the final step of turning it into action.",
-      "solution": "Daily information is captured via photo, voice, and notification collection, AI interprets the key information, and the result is turned into a today's to-do list with hard-to-miss strong reminders. The app structures the read-remember-act burden on the user's behalf, so all they need to do is check what to do today.",
-      "keyFeatures": [
-        {
-          "title": "Daily information input",
-          "description": "Captures medicine labels, bills, and notifications through photos, voice, and notification collection—methods seniors can use comfortably—lowering the entry barrier of the input stage itself."
-        },
-        {
-          "title": "AI information parsing",
-          "description": "Using the inPaser engine, it extracts date, time, place, amount, medication, and priority, structuring unstructured daily information into actionable data."
-        },
-        {
-          "title": "Today's to-do conversion",
-          "description": "Organizes the parsed information into a today's to-do list that seniors can act on immediately, with strong reminders and voice guidance that connect through to execution."
-        }
-      ],
-      "architecture": "Centered on an Android app built with Flutter·Dart, it places an interpretation layer combining OCR, an LLM, and the in-house inPaser engine, composing a flow of input → interpretation → today's to-do → completion record along with terms and history screens.",
-      "learnings": "I confirmed that for social-impact apps, UX design that actually carries the user through to action—more than technical sophistication—determines success. Especially for seniors, designing by removing steps is harder and more important than adding features."
-    },
-    "achievements": {
-      "awards": [
-        {
-          "title": "Dynamic Dankook Startup Idea Competition (High School Division)",
-          "organization": "Dankook University",
-          "date": "2026",
-          "rank": "Excellence Award",
-          "description": "Senior reminder-to-action app concept and MVP"
-        }
-      ],
-      "metrics": [],
-      "press": []
-    },
-    "visibility": {
-      "showOnHome": false,
-      "showInProjects": true,
-      "allowDetailPage": true
-    }
-  },
-  {
-    "id": "patentsense",
-    "name": "PatentSense",
-    "slug": "patentsense",
-    "tagline": "Agentic AI workflow for patent similarity analysis and idea validation",
-    "summary": "LangGraph-based AI agent automating patent search, ranking, and analysis",
-    "description": "PatentSense is an AI agent that converts natural-language startup ideas into technical patent queries, retrieves related Korean patents from KIPRIS, and generates structured similarity reports using Solar Embeddings and LLM-based reasoning. Instead of relying on a single LLM call, the system is designed as an agentic workflow with separated stages for retrieval, ranking, fallback handling, and report generation. Developed as part of the AI·SW Maestro 17th technical training project, the system received positive feedback for its workflow architecture and implementation quality.",
-    "category": "ai",
-    "status": "mvp",
-    "isMain": false,
-    "featuredOrder": null,
-    "period": {
-      "start": "2026",
-      "end": "2026"
-    },
-    "links": {
-      "live": null,
-      "github": "https://github.com/ASM-17-AI-22/patentsense-.git",
-      "demo": null,
-      "article": null
-    },
-    "media": {
-      "thumbnail": null,
-      "images": [],
-      "videos": []
-    },
-    "techStack": {
-      "frontend": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Streamlit"
-      ],
-      "backend": [
-        "FastAPI",
-        "Python"
-      ],
-      "database": [],
-      "infra": [
-        "Docker Compose"
-      ],
-      "ai": [
-        "LangGraph",
-        "Solar LLM",
-        "Solar Embedding",
-        "Vector Similarity"
-      ],
-      "tools": [
-        "KIPRIS Plus API",
-        "SSE"
-      ]
-    },
-    "team": {
-      "type": "team",
-      "size": 4,
-      "myRoles": [
-        "Frontend",
-        "Workflow Feedback",
-        "Testing"
-      ],
-      "contribution": "Provided feedback and testing on the agentic workflow structure and contributed to frontend enhancements and UI improvements",
-      "otherMembers": [
-        {
-          "label": "Bae In-soo",
-          "roles": [
-            "Planning",
-            "Presentation",
-            "Documentation"
-          ],
-          "contribution": "Handled proposal writing, presentation materials, project documentation, and the overall presentation flow"
-        },
-        {
-          "label": "Jung Young-in",
-          "roles": [
-            "Backend",
-            "GitHub Collaboration"
-          ],
-          "contribution": "Supported backend implementation and managed GitHub collaboration rules and project operations"
-        },
-        {
-          "label": "Jung Je-il",
-          "roles": [
-            "AI Workflow",
-            "Implementation",
-            "Testing"
-          ],
-          "contribution": "Played a core role in overall system implementation, focusing on agentic workflow implementation and testing"
-        }
-      ]
-    },
-    "details": {
-      "problem": "When reviewing startup or invention ideas, it's hard to quickly gauge similarity to existing patents. Patent search requires understanding precise technical terms and classification systems, raising the entry barrier, and it takes a non-expert a long time to judge whether their idea already exists.",
-      "solution": "It converts natural-language ideas into technical search keywords and automates KIPRIS patent retrieval → embedding similarity ranking → LLM report generation as a single agentic workflow. Users simply write their idea in everyday language and receive a report covering similar patents, conflict points, and differentiation strategy.",
-      "keyFeatures": [
-        {
-          "title": "Keyword extraction",
-          "description": "Converts an idea written in everyday language into technical keywords suited to patent search, so users can start an accurate search even without expert search knowledge."
-        },
-        {
-          "title": "Patent retrieval & ranking",
-          "description": "Collects related Korean patents via the KIPRIS Plus API and sorts them by Solar Embedding-based similarity to surface the five most similar results."
-        },
-        {
-          "title": "Analysis report generation",
-          "description": "Generates a Korean markdown report including conflict points and differentiation strategy against similar patents, providing an output ready for decision-making."
-        }
-      ],
-      "architecture": "A linear agent workflow built with LangGraph separates search, retrieval, ranking, analysis, and fallback, integrating a FastAPI·Python backend, a Next.js/Streamlit UI, the KIPRIS Plus API, and Solar LLM·Embedding. Docker Compose bundles the runtime, and SSE delivers progress in real time.",
-      "learnings": "I learned that an agentic workflow separating search, ranking, analysis, and exception handling into stages greatly improves the completeness and reliability of results compared to a single LLM call. Placing a fallback at each stage proved decisive for stability in real usage."
-    },
-    "achievements": {
-      "awards": [],
-      "metrics": [
-        {
-          "label": "Coach Feedback",
-          "value": "Positive evaluation of implementation quality and Agentic Workflow understanding"
-        }
-      ],
-      "press": []
-    },
-    "visibility": {
-      "showOnHome": false,
-      "showInProjects": true,
-      "allowDetailPage": true
-    }
-  },
-  {
-    "id": "safe-ground",
-    "name": "Safe Ground",
-    "slug": "safe-ground",
-    "tagline": "Traffic safety application visualizing accident-prone zones with public data",
-    "summary": "Map-based safety application combining T-map APIs and public accident datasets",
-    "description": "Safe Ground is a public-safety application that visualizes high-risk traffic accident areas around schools using T-map APIs and Korean public accident datasets. By converting statistical accident records into intuitive map overlays and risk-level color systems, the application helps students recognize dangerous routes in their daily commute. The project focused on transforming underutilized public data into actionable safety information and won the Grand Prize at the DKSH Safety App Challenge.",
-    "category": "app",
-    "status": "launched",
-    "isMain": false,
-    "featuredOrder": null,
-    "period": {
-      "start": "2025-09",
-      "end": "2025-10"
-    },
-    "links": {
-      "live": null,
-      "github": null,
-      "demo": null,
-      "article": null
-    },
-    "media": {
-      "thumbnail": null,
-      "images": [],
-      "videos": []
-    },
-    "techStack": {
-      "frontend": [
-        "Flutter",
-        "Dart"
-      ],
-      "backend": [],
-      "database": [],
-      "infra": [],
-      "ai": [],
-      "tools": [
-        "T-map API",
-        "K-Road Data",
-        "Public Data"
-      ]
-    },
-    "team": {
-      "type": "solo",
-      "size": 1,
-      "myRoles": [
-        "App Development",
-        "Data Visualization",
-        "UI/UX"
-      ],
-      "contribution": "Handled app planning, Flutter implementation, public data integration, and risk-level visualization"
-    },
-    "details": {
-      "problem": "Even on roads they travel every day, students find it hard to intuitively recognize which areas around school are accident-prone. Accident statistics are open as public data, but in table and figure form they're hard to feel in connection with actual walking routes.",
-      "solution": "By combining public accident data with a map API, accident-prone areas are visualized on the map in risk-level colors, providing safety information so users can immediately grasp dangerous segments along their own routes.",
-      "keyFeatures": [
-        {
-          "title": "Accident hotspot visualization",
-          "description": "Displays traffic accident data directly on the map, turning statistics into risk areas tied to walking routes for intuitive understanding."
-        },
-        {
-          "title": "Risk-level color coding",
-          "description": "Distinguishes colors by risk level in stages so users can quickly recognize the degree of danger just by scanning the map."
-        },
-        {
-          "title": "Map API integration",
-          "description": "Combines the T-map API with K-Road accident data to build a trustworthy safety map on the actual road network."
-        }
-      ],
-      "architecture": "A structure where a Flutter·Dart app integrates the T-map API and public accident data, processes the collected data by risk level, and renders it through a map-based visualization UI.",
-      "learnings": "I felt firsthand that combining open-but-underused public data with APIs and visualization turns it into a tool that solves real-life safety problems. I confirmed the importance of designing data to be connected to action rather than merely shown."
-    },
-    "achievements": {
-      "awards": [
-        {
-          "title": "2025 Safety App Development Challenge",
-          "organization": "Dankook University Software High School",
-          "date": "2025",
-          "rank": "Grand Prize",
-          "description": "Safe Ground, a safety app visualizing traffic accident risk zones"
-        }
-      ],
-      "metrics": [],
-      "press": []
-    },
-    "visibility": {
-      "showOnHome": false,
-      "showInProjects": true,
-      "allowDetailPage": true
-    }
-  },
-  {
-    "id": "obd-ii-can-tester",
-    "name": "OBD-II CAN Tester",
-    "slug": "obd-ii-can-tester",
-    "tagline": "Real-time automotive diagnostic and CAN visualization tool",
-    "summary": "OBD-II diagnostic platform visualizing live vehicle telemetry and hybrid states",
-    "description": "OBD-II CAN Tester is a real-time automotive diagnostic tool that asynchronously collects six different PID values from vehicle OBD-II systems, including RPM, speed, intake temperature, throttle position, MAF, and coolant temperature. Built with Python, Tkinter, and Matplotlib, the system visualizes live telemetry data while inferring EV, Hybrid, and Stop driving states based on vehicle behavior patterns. The project was tested on a real 2012 Toyota Prius and reflects a broader interest in mobility systems and real-time data processing.",
-    "category": "tool",
-    "status": "prototype",
-    "isMain": false,
-    "featuredOrder": null,
-    "period": {
-      "start": null,
-      "end": null
-    },
-    "links": {
-      "live": null,
-      "github": null,
-      "demo": null,
-      "article": null
-    },
-    "media": {
-      "thumbnail": null,
-      "images": [],
-      "videos": [
-        {
-          "title": "OBD-II CAN Tester Demo",
-          "url": "https://www.youtube.com/watch?v=lWJn71iuwEQ",
-          "thumbnail": null
-        }
-      ]
-    },
-    "techStack": {
-      "frontend": [
-        "Tkinter",
-        "Matplotlib"
-      ],
-      "backend": [
-        "Python"
-      ],
-      "database": [],
-      "infra": [],
-      "ai": [],
-      "tools": [
-        "OBD-II",
-        "CAN",
-        "obd.Async"
-      ]
-    },
-    "team": {
-      "type": "solo",
-      "size": 1,
-      "myRoles": [
-        "Automotive Data",
-        "GUI Development",
-        "Real-time Visualization"
-      ],
-      "contribution": "Handled OBD-II data collection, asynchronous polling, the real-time graph UI, and the hybrid-state detection logic"
-    },
-    "details": {
-      "problem": "A wealth of data flows inside a vehicle, but it's hard for drivers or developers to check it in real time and interpret the driving state. The values accessible via OBD-II are raw, so reading them as meaningful states requires separate processing and visualization.",
-      "solution": "It asynchronously collects six key PIDs from the OBD-II port and visualizes the vehicle state through real-time graphs and a hybrid-state detection UI. The collected raw data is interpreted with domain rules to convert it into human-readable states like EV mode, engine running, or stopped.",
-      "keyFeatures": [
-        {
-          "title": "Asynchronous PID collection",
-          "description": "Uses obd.Async to continuously and periodically collect six vehicle metrics such as RPM and speed, designed so collection latency doesn't block the UI."
-        },
-        {
-          "title": "Real-time graphs",
-          "description": "A Matplotlib-based 3x2 graph refreshes each PID at one-second intervals, making it possible to observe the changing vehicle state in real time while driving."
-        },
-        {
-          "title": "Hybrid-state detection",
-          "description": "Infers EV MODE, Hybrid MODE, and Stop states from the combination of RPM and speed, interpreting raw values as states in a driving context."
-        }
-      ],
-      "architecture": "data.py handles the OBD connection and collection layer, ui.py the Tkinter·Matplotlib-based GUI, and main.py the threading structure that bridges the two. Collection and rendering are separated to satisfy both real-time needs and the GUI main-thread constraint.",
-      "learnings": "I gained experience handling a hardware interface, real-time data polling, the GUI main-thread constraint, and domain-based state interpretation all within one project. In particular, I confirmed that domain logic translating raw data into meaningful states creates more value than mere collection."
-    },
-    "achievements": {
-      "awards": [],
-      "metrics": [
-        {
-          "label": "Test Environment",
-          "value": "Tested on a real 2012 Toyota Prius"
-        }
-      ],
-      "press": []
-    },
-    "visibility": {
-      "showOnHome": false,
-      "showInProjects": true,
-      "allowDetailPage": true
-    }
-  },
-  {
-    "id": "witch",
-    "name": "Witch",
-    "slug": "witch",
-    "tagline": "Team-based elemental wave defense game built with pygame",
-    "summary": "2D strategy defense game featuring elemental combat and wave systems",
-    "description": "Witch is a 2D wave-defense game where players place elemental spirits onto a 4x6 battlefield grid to defend against incoming monsters. The project includes elemental affinity systems, wave progression, scene transitions, animation state machines, and executable packaging through PyInstaller. Developed as a four-person team project, the work focused heavily on development pipeline organization, Git collaboration workflows, and data structuring to improve team scalability and parallel development.",
-    "category": "game",
-    "status": "archived",
-    "isMain": false,
-    "featuredOrder": null,
-    "period": {
-      "start": null,
-      "end": null
-    },
-    "links": {
-      "live": null,
-      "github": "https://github.com/aidengoldkr/Witch",
-      "demo": null,
-      "article": null
-    },
-    "media": {
-      "thumbnail": null,
-      "images": [],
-      "videos": [
-        {
-          "title": "Demo Video",
-          "url": "https://youtu.be/N-ORXt47zEc",
-          "thumbnail": null
-        }
-      ]
-    },
-    "techStack": {
-      "frontend": [],
-      "backend": [
-        "Python"
-      ],
-      "database": [],
-      "infra": [],
-      "ai": [],
-      "tools": [
-        "Pygame",
-        "PyInstaller",
-        "Git"
-      ]
-    },
-    "team": {
-      "type": "team",
-      "size": 4,
-      "myRoles": [
-        "Pipeline Management",
-        "Git Collaboration",
-        "Data Structuring"
-      ],
-      "contribution": "Handled development pipeline management, Git version control, data structuring, and organizing the team's development flow",
-      "otherMembers": [
-        {
-          "label": "Hwang Ji-sung",
-          "roles": [
-            "Lead Programming",
-            "Gameplay Logic"
-          ],
-          "contribution": "Designed the game's base structure and developed the gameplay logic"
-        },
-        {
-          "label": "Jung Se-jin",
-          "roles": [
-            "Art",
-            "Graphic Design"
-          ],
-          "contribution": "Created graphic assets and illustration and visual resources"
-        },
-        {
-          "label": "Park Woo-won",
-          "roles": [
-            "Planning",
-            "Narrative Design"
-          ],
-          "contribution": "Handled game planning, world-building, story writing, and narrative design"
-        }
-      ]
-    },
-    "details": {
-      "problem": "In team game development, code, image/sound assets, wave data, and build artifacts quickly get mixed up. Without organization, conflicts become frequent and it gets hard to trace who changed what, sharply raising collaboration and maintenance costs.",
-      "solution": "By organizing a Git branch strategy, data-file-based wave configuration, consistent asset-loading rules, and a PyInstaller deployment structure, the team-based game development flow was systematized. Separating content (wave/element data) from logic let teammates develop in parallel while encroaching less on each other's work.",
-      "keyFeatures": [
-        {
-          "title": "4x6 grid combat",
-          "description": "Implements strategic placement combat where players drag spirits onto the grid and defend against monsters entering row by row."
-        },
-        {
-          "title": "Element-based system",
-          "description": "Applies six elements—water, fire, grass, light, stone, dark—to spirits and monsters, adding affinity strategy to placement choices."
-        },
-        {
-          "title": "Wave & scene structure",
-          "description": "Supports story_wave.json-based data-driven waves and start·story·game·ending scene transitions, so content can be adjusted via data without code changes."
-        }
-      ],
-      "architecture": "A pygame structure centered on the Game class in main.py, combined with supporting modules such as spirit, monster, effect, button, and mana; wave and element data are separated into external files to apply a data-driven design.",
-      "learnings": "While directly handling the real-time game loop, state machines, and data-driven wave design, I experienced that in team development, organizing the Git workflow and the data/asset structure matters more to collaboration speed than the code itself."
-    },
-    "achievements": {
-      "awards": [
-        {
-          "title": "National Youth Open SW GAME Coding Competition (with Hanyang University)",
-          "organization": "Hanyang University ERICA",
-          "date": "2025",
-          "rank": "Excellence Award",
-          "description": "Team Opertuna"
-        }
-      ],
-      "metrics": [],
-      "press": []
-    },
-    "visibility": {
-      "showOnHome": false,
-      "showInProjects": true,
-      "allowDetailPage": true
-    }
-  },
-  {
-    "id": "aiden-portfolio",
-    "name": "Aiden Portfolio",
-    "slug": "aiden-portfolio",
-    "tagline": "Minimal portfolio platform presenting projects through product storytelling",
-    "summary": "Personal portfolio website organizing projects, achievements, and growth into a unified narrative",
-    "description": "Aiden Portfolio is a minimal dark-themed portfolio website designed around product storytelling rather than simple project listings. Structured into Hero, Journey, Projects, and Elsewhere sections, the platform focuses on connecting projects into a coherent narrative centered on execution, product building, and long-term growth. Project data is managed through JSON-driven structures to enable scalable expansion and maintain consistency across the platform.",
-    "category": "web",
-    "status": "launched",
-    "isMain": false,
-    "featuredOrder": null,
-    "period": {
-      "start": "2026",
-      "end": null
-    },
-    "links": {
-      "live": null,
-      "github": null,
-      "demo": null,
-      "article": null
-    },
-    "media": {
-      "thumbnail": null,
-      "images": [],
-      "videos": []
-    },
-    "techStack": {
-      "frontend": [
-        "Next.js",
-        "React",
-        "TypeScript"
-      ],
-      "backend": [],
-      "database": [],
-      "infra": [
-        "Vercel",
-        "Cloudflare DNS"
-      ],
-      "ai": [],
-      "tools": [
-        "Framer Motion"
-      ]
-    },
-    "team": {
-      "type": "solo",
-      "size": 1,
-      "myRoles": [
-        "Frontend",
-        "Branding",
-        "Content Structure"
-      ],
-      "contribution": "Handled the branding direction, section structure, project data structure, and frontend implementation"
-    },
-    "details": {
-      "problem": "When various projects, awards, and activities are scattered, each may be impressive yet fail to convey a single positioning of what this person does. The more information there is, the more the core narrative tends to blur.",
-      "solution": "With product-centered storytelling and a restrained minimal UI, it selectively shows only the core projects and growth flow. By connecting the year-by-year journey with representative projects, it organizes scattered outputs into one career narrative.",
-      "keyFeatures": [
-        {
-          "title": "Journey Timeline",
-          "description": "Organizes the year-by-year growth flow and key turning points to show the context of how I developed, not just the outputs."
-        },
-        {
-          "title": "Project System",
-          "description": "Manages projects on a JSON-data basis and designs them to expand into detail pages, keeping a consistent structure even as content grows."
-        },
-        {
-          "title": "Minimal Dark UI",
-          "description": "A black background, limited accent colors, and restrained motion create an impression of quiet confidence, focusing attention on the content."
-        }
-      ],
-      "architecture": "On a Next.js·React·TypeScript static/dynamic section structure, Framer Motion adds restrained interactions, deployed via Vercel with the domain managed through Cloudflare DNS. Project data is separated into JSON for a data-driven rendering structure.",
-      "learnings": "I organized the insight that a portfolio is not a page that lists a lot of information but a single product that clearly shows the flow and positioning between projects. I confirmed firsthand through design that what you leave out matters as much as what you put in."
-    },
-    "achievements": {
-      "awards": [],
-      "metrics": [],
-      "press": []
-    },
-    "visibility": {
-      "showOnHome": false,
-      "showInProjects": true,
-      "allowDetailPage": true
-    }
+    "name": "VERTEX",
+    "description": "A 20-member digital product development club at Dankook University Software High School that I founded and led as its first president. As a team of four, we built a study-room kiosk with student-ID barcode check-in, seat availability and a teacher CMS, piloted at the school in November 2026; I was the main developer of its server and CMS.",
+    "tags": [
+      "Next.js",
+      "NestJS",
+      "PostgreSQL",
+      "AWS",
+      "Kiosk"
+    ],
+    "url": "https://vertex-dksh.org",
+    "images": [
+      {
+        "src": "/asset/projects/vertex-kiosk.webp",
+        "alt": "Study-room kiosk home screen showing 60 seats left with check-in and check-out buttons.",
+        "width": 1600,
+        "height": 960
+      }
+    ]
   }
 ]

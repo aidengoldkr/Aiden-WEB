@@ -184,7 +184,7 @@
 
 .achievementGrid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 0.8fr;
+  grid-template-columns: 1.4fr 1fr;
   gap: calc(clamp(24px, 4vw, 56px) * var(--desktop-scale));
 }
 

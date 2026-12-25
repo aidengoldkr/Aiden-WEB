@@ -7,22 +7,24 @@ export default function LangToggle() {
   const { language, setLanguage } = useLanguage();
 
   return (
-    <header className={styles.topBar}>
-      <div className={styles.langToggle}>
-        <span
-          className={`${styles.langBtn} ${language === "ko" ? styles.langActive : ""}`}
-          onClick={() => setLanguage("ko")}
-        >
-          KOR
-        </span>
-        <span className={styles.langDivider}>|</span>
-        <span
-          className={`${styles.langBtn} ${language === "en" ? styles.langActive : ""}`}
-          onClick={() => setLanguage("en")}
-        >
-          ENG
-        </span>
-      </div>
-    </header>
+    <div className={styles.langToggle}>
+      <button
+        type="button"
+        className={`${styles.langBtn} ${language === "ko" ? styles.langActive : ""}`}
+        aria-pressed={language === "ko"}
+        onClick={() => setLanguage("ko")}
+      >
+        KOR
+      </button>
+      <span className={styles.langDivider} aria-hidden="true">|</span>
+      <button
+        type="button"
+        className={`${styles.langBtn} ${language === "en" ? styles.langActive : ""}`}
+        aria-pressed={language === "en"}
+        onClick={() => setLanguage("en")}
+      >
+        ENG
+      </button>
+    </div>
   );
 }
